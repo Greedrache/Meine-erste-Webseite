@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greedrache</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Economica:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1>Greedrache🐉 </h1>
+        <table class="linkcontainer">
+            <tr>
+                <th><a class="link" href="#brawlhalla">Meine Legenden</a></th>
+            </tr>
+            <tr>
+                <th><a class="link" href="#übermich">Über mich</a></th>
+            </tr>
+            <tr>
+                <th><a class="link" href="#interessen">Interessen</a></th>
+            </tr>
+        </table>
+    </header>
+
+    <main id="brawlhalla">
+        <h2>Meine Legenden</h2>
+        <table class="bhcontainer">
+            <tr>
+                <td><img class="legends" src="img/jaeyun.jpg"></td>
+                <td><img class="legends" src="img/kor.png"></td>
+                <td><img class="legends" src="img/magyar.png"></td>
+            </tr>
+
+            <tr>
+                <td>Jaeyun</td>
+                <td>Kor</td>
+                <td>Magyar</td>
+            </tr>
+        </table>
+    </main>
+    <div id="übermich">
+        <h2>Über mich</h2>
+        <table class="Übermichcontainer">
+            <tr>
+                <td class="nameusw">Name: Tim Thiele</td>
+            </tr>
+            <tr>
+                <td class="nameusw">Geboren: 03.08.2009</td>
+            </tr>
+        </table>
+    </div>
+
+    <div>
+        <table class="Übermichcontainer">
+            <h2 id="interessen">Interessen</h2>
+            <td class="nameusw"> 1. Programmieren <br>2. Geschichte <br>3. Mathematik <br>4. Sprachen <br>5. Physik
+                <br>6. Schach <br>7. Aktien <br>8. Flaggen <br>9. Geographie
+            </td>
+        </table>
+    </div>
+
+    <footer></footer>
+
+
+
+
+</body>
+<style>
+    body {
+        margin: 0;
+       font-family: "Economica", sans-serif;
+        background-color: #141414;
+    }
+
+    table {
+        width: 100%;
+        height: 50vh;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 120px;
+        box-shadow: 0px 7px 9px 3px #000000;
+        height: 120px;
+        background-color: #f4ea61;
+        display: flex;
+        justify-content: center;
+        border-radius: 40px;
+        margin-left: 200px;
+        margin-right: 200px;
+        text-align: center;
+        right: 0;
+        padding: 40px;
+        align-items: center;
+        margin-top: 20px;
+    }
+
+
+
+    th {
+        border-radius: 40px;
+    }
+
+    header {
+        background-image: url(img/magyar.png);
+        background-size: cover;
+        height: 100vh;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .link {
+        text-decoration: none;
+        font-size: 64px;
+        justify-content: space-around;
+        flex-direction: row;
+        border-radius: 40px;
+        background-color: #f2f2f3;
+        color: #000000;
+        padding: 30px;
+    }
+
+    .link:hover {
+        color: rgb(25, 81, 235);
+    }
+
+    .legends {
+        height: 300px;
+        width: 400px;
+    }
+
+    h2 {
+        text-align: center;
+        font-size: 64px;
+        background-color: #ffffff;
+        color: #000000;
+        margin-left: 350px;
+        margin-right: 350px;
+        border-radius: 20px;
+        margin-top: 200px;
+        padding: 20px;
+    }
+
+    .bhcontainer {
+        font-size: 50px;
+        color: #f2f2f3;
+    }
+
+    .Übermichcontainer {
+        font-size: 50px;
+        padding: 30px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .nameusw {
+        background-color: #ebce2b;
+        border-radius: 16px;
+        padding: 20px;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    footer {
+        height: 100px;
+        background-color: #999191;
+        margin-top: 200px;
+    }
+</style>
+
+</html>
+ 
